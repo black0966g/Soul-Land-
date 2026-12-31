@@ -5,7 +5,7 @@ package.domain = org.openai
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
-requirements = python3,kivy
+requirements = python3,kivy==2.3.1
 orientation = landscape
 fullscreen = 1
 android.permissions = VIBRATE
@@ -18,5 +18,5 @@ android.build_tools_version = 33.0.2
 p4a.bootstrap = sdl2
 
 [buildozer]
-log_level = 2
+log_level = 1
 warn_on_root = 1
