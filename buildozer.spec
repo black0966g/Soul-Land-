@@ -5,7 +5,7 @@ package.domain = org.openai
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
-requirements = python3==3.10.12,kivy
+requirements = python3,kivy
 orientation = landscape
 fullscreen = 1
 android.permissions = VIBRATE
