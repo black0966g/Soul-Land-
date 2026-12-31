@@ -18,5 +18,5 @@ android.build_tools_version = 33.0.2
 p4a.bootstrap = sdl2
 
 [buildozer]
-log_level = 1
+log_level = 2
 warn_on_root = 1
