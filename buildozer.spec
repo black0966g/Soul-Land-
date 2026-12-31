@@ -13,6 +13,9 @@ android.api = 33
 android.minapi = 23
 android.archs = arm64-v8a, armeabi-v7a
 android.accept_sdk_license = True
+android.sdk_path =
+android.ndk = 25b
+android.build_tools_version = 33.0.2
 p4a.bootstrap = sdl2
 
 [buildozer]
