@@ -31,6 +31,10 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install buildozer "Cython==0.29.36"
+      - name: Install Android Build Tools 33.0.2
+        run: |
+          yes | sdkmanager --sdk_root=/home/runner/.buildozer/android/platform/android-sdk "build-tools;33.0.2" || true
+          echo "build-tools installed"
 
       - name: Build Android APK
         run: buildozer android debug
